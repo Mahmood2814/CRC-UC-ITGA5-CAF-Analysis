@@ -1,0 +1,415 @@
+[INFO   ] Starting gmx_MMPBSA 1.7.1
+[INFO   ] Command line
+  mpirun -np 16 gmx_MMPBSA -i /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/MMPBSA/Full_Run_20261129_174241/mmpbsa_production.in -cs /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr -ci /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/index_protein.ndx -cg 1 2 -ct production_100ps.xtc -cp /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/MMPBSA/Complex2/Topology/complex_protein.top -o FINAL_RESULTS_MMPBSA.dat -eo FINAL_RESULTS_MMPBSA.csv -do FINAL_DECOMP_MMPBSA.dat -deo FINAL_DECOMP_MMPBSA.csv -nogui (reconstructed)
+
+[DEBUG  ] |Input file:
+[DEBUG  ] |--------------------------------------------------------------
+[DEBUG  ] |&general
+[DEBUG  ] | startframe=1,
+[DEBUG  ] | endframe=3001,
+[DEBUG  ] | interval=1,
+[DEBUG  ] | temperature=300.0,
+[DEBUG  ] | PBRadii=4,
+[DEBUG  ] | interaction_entropy=0,
+[DEBUG  ] | c2_entropy=0,
+[DEBUG  ] |/
+[DEBUG  ] |&pb
+[DEBUG  ] | istrng=0.150,
+[DEBUG  ] | indi=1.0,
+[DEBUG  ] | exdi=80.0,
+[DEBUG  ] | ipb=2,
+[DEBUG  ] | inp=1,
+[DEBUG  ] | sprob=1.4,
+[DEBUG  ] | cavity_surften=0.005,
+[DEBUG  ] | cavity_offset=0.0,
+[DEBUG  ] |/
+[DEBUG  ] |&decomp
+[DEBUG  ] | idecomp=2,
+[DEBUG  ] | dec_verbose=1,
+[DEBUG  ] | print_res="all",
+[DEBUG  ] |/
+[DEBUG  ] |--------------------------------------------------------------
+[DEBUG  ] 
+[INFO   ] Checking /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/MMPBSA/Full_Run_20261129_174241/mmpbsa_production.in input file...
+[INFO   ] Checking /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/MMPBSA/Full_Run_20261129_174241/mmpbsa_production.in input file...Done.
+
+[INFO   ] Checking external programs...
+[INFO   ] cpptraj found! Using /data/basharat/khan/simulations/peptide_MD/complex_2/software/environments/mmpbsa-env/bin/cpptraj
+[INFO   ] tleap found! Using /data/basharat/khan/simulations/peptide_MD/complex_2/software/environments/mmpbsa-env/bin/tleap
+[INFO   ] parmchk2 found! Using /data/basharat/khan/simulations/peptide_MD/complex_2/software/environments/mmpbsa-env/bin/parmchk2
+[INFO   ] sander found! Using /data/basharat/khan/simulations/peptide_MD/complex_2/software/environments/mmpbsa-env/bin/sander
+[INFO   ] Using GROMACS version > 5.x.x!
+[INFO   ] gmx found! Using /data/basharat/khan/simulations/peptide_MD/complex_2/software/environments/mmpbsa-env/bin.AVX2_256/gmx
+[INFO   ] Checking external programs...Done.
+
+[INFO   ] Building AMBER topologies from GROMACS files...
+[INFO   ] Generating PDB files from GROMACS structure files...
+[INFO   ] Making gmx_MMPBSA index for complex...
+[DEBUG  ] Running command: echo -e "name 1 GMXMMPBSA_REC\n name 2 GMXMMPBSA_LIG\n  1 | 2\n name 10 GMXMMPBSA_REC_GMXMMPBSA_LIG\n q\n" | /data/basharat/khan/simulations/peptide_MD/complex_2/software/environments/mmpbsa-env/bin.AVX2_256/gmx make_ndx -n /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/index_protein.ndx -o _GMXMMPBSA_COM_index.ndx -f /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr
+[DEBUG  ]                :-) GROMACS - gmx make_ndx, 2026.3-conda_forge (-:
+[DEBUG  ] 
+[DEBUG  ] Executable:   /data/basharat/khan/simulations/peptide_MD/complex_2/software/environments/mmpbsa-env/bin.AVX2_256/gmx
+[DEBUG  ] Data prefix:  /data/basharat/khan/simulations/peptide_MD/complex_2/software/environments/mmpbsa-env
+[DEBUG  ] Working dir:  /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/MMPBSA/Full_Run_20261129_174241/Complex2
+[DEBUG  ] Command line:
+[DEBUG  ]   gmx make_ndx -n /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/index_protein.ndx -o _GMXMMPBSA_COM_index.ndx -f /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr
+[DEBUG  ] 
+[DEBUG  ] 
+[DEBUG  ] Reading structure file
+[DEBUG  ] Reading file /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr, VERSION 2026.4 (single precision)
+[DEBUG  ] Reading file /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr, VERSION 2026.4 (single precision)
+[DEBUG  ] 
+[DEBUG  ] GROMACS reminds you: "I believe in miracles cause I'm one" (The Ramones)
+[DEBUG  ] 
+[DEBUG  ] Going to read 1 old index file(s)
+[DEBUG  ] 
+[DEBUG  ]   0 Protein             :  9169 atoms
+[DEBUG  ]   1 Receptor            :  8938 atoms
+[DEBUG  ]   2 Peptide             :   231 atoms
+[DEBUG  ]   3 Receptor_CA         :   601 atoms
+[DEBUG  ]   4 Peptide_CA          :    11 atoms
+[DEBUG  ]   5 Receptor_Backbone   :  1803 atoms
+[DEBUG  ]   6 Peptide_Backbone    :    33 atoms
+[DEBUG  ]   7 Complex_Backbone    :  1836 atoms
+[DEBUG  ]   8 Receptor_Heavy      :  4568 atoms
+[DEBUG  ]   9 Peptide_Heavy       :   118 atoms
+[DEBUG  ] 
+[DEBUG  ]  nr : group      '!': not  'name' nr name   'splitch' nr    Enter: list groups
+[DEBUG  ]  'a': atom       '&': and  'del' nr         'splitres' nr   'l': list residues
+[DEBUG  ]  't': atom type  '|': or   'keep' nr        'splitat' nr    'h': help
+[DEBUG  ]  'r': residue              'res' nr         'chain' char
+[DEBUG  ]  "name": group             'case': case sensitive           'q': save and quit
+[DEBUG  ]  'ri': residue index
+[DEBUG  ] 
+[DEBUG  ] > 
+[DEBUG  ] 
+[DEBUG  ] > 
+[DEBUG  ] 
+[DEBUG  ] > 
+[DEBUG  ] Copied index group 1 'GMXMMPBSA_REC'
+[DEBUG  ] Copied index group 2 'GMXMMPBSA_LIG'
+[DEBUG  ] Merged two groups with OR: 8938 231 -> 9169
+[DEBUG  ] 
+[DEBUG  ] > 
+[DEBUG  ] 
+[DEBUG  ] > 
+[INFO   ] Normal Complex: Saving group Receptor_Peptide (1_2) in _GMXMMPBSA_COM_index.ndx file as _GMXMMPBSA_COM.pdb
+[DEBUG  ] Running command: echo -e "GMXMMPBSA_REC_GMXMMPBSA_LIG"| /data/basharat/khan/simulations/peptide_MD/complex_2/software/environments/mmpbsa-env/bin.AVX2_256/gmx trjconv -f production_100ps.xtc -s /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr -o _GMXMMPBSA_COM.pdb -n _GMXMMPBSA_COM_index.ndx -dump 0
+[DEBUG  ]                :-) GROMACS - gmx trjconv, 2026.3-conda_forge (-:
+[DEBUG  ] 
+[DEBUG  ] Executable:   /data/basharat/khan/simulations/peptide_MD/complex_2/software/environments/mmpbsa-env/bin.AVX2_256/gmx
+[DEBUG  ] Data prefix:  /data/basharat/khan/simulations/peptide_MD/complex_2/software/environments/mmpbsa-env
+[DEBUG  ] Working dir:  /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/MMPBSA/Full_Run_20261129_174241/Complex2
+[DEBUG  ] Command line:
+[DEBUG  ]   gmx trjconv -f production_100ps.xtc -s /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr -o _GMXMMPBSA_COM.pdb -n _GMXMMPBSA_COM_index.ndx -dump 0
+[DEBUG  ] 
+[DEBUG  ] Will write pdb: Protein data bank file
+[DEBUG  ] Reading file /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr, VERSION 2026.4 (single precision)
+[DEBUG  ] Reading file /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr, VERSION 2026.4 (single precision)
+[DEBUG  ] Group     0 (        Protein) has  9169 elements
+[DEBUG  ] Group     1 (  GMXMMPBSA_REC) has  8938 elements
+[DEBUG  ] Group     2 (  GMXMMPBSA_LIG) has   231 elements
+[DEBUG  ] Group     3 (    Receptor_CA) has   601 elements
+[DEBUG  ] Group     4 (     Peptide_CA) has    11 elements
+[DEBUG  ] Group     5 (Receptor_Backbone) has  1803 elements
+[DEBUG  ] Group     6 (Peptide_Backbone) has    33 elements
+[DEBUG  ] Group     7 (Complex_Backbone) has  1836 elements
+[DEBUG  ] Group     8 ( Receptor_Heavy) has  4568 elements
+[DEBUG  ] Group     9 (  Peptide_Heavy) has   118 elements
+[DEBUG  ] Group    10 (GMXMMPBSA_REC_GMXMMPBSA_LIG) has  9169 elements
+[DEBUG  ] Select a group: Reading frame       0 time    0.000   
+[DEBUG  ] Precision of production_100ps.xtc is 0.001 (nm)
+[DEBUG  ] Reading frame       1 time  100.000   
+[DEBUG  ] Dumping frame at t= 0 ps
+[DEBUG  ] Last written: frame      0 time    0.000
+[DEBUG  ] 
+[DEBUG  ] 
+[DEBUG  ] GROMACS reminds you: "I believe in miracles cause I'm one" (The Ramones)
+[DEBUG  ] 
+[DEBUG  ] Note that major changes are planned in future for trjconv, to improve usability and utility.
+[DEBUG  ] Select group for output
+[DEBUG  ] Selected 10: 'GMXMMPBSA_REC_GMXMMPBSA_LIG'
+[INFO   ] No receptor structure file was defined. Using ST approach...
+[INFO   ] Using receptor structure from complex to generate AMBER topology
+[INFO   ] Normal Receptor: Saving group Receptor (1) in _GMXMMPBSA_COM_index.ndx file as _GMXMMPBSA_REC.pdb
+[DEBUG  ] Running command: echo -e "1"| /data/basharat/khan/simulations/peptide_MD/complex_2/software/environments/mmpbsa-env/bin.AVX2_256/gmx trjconv -f production_100ps.xtc -s /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr -o _GMXMMPBSA_REC.pdb -n _GMXMMPBSA_COM_index.ndx -dump 0
+[DEBUG  ]                :-) GROMACS - gmx trjconv, 2026.3-conda_forge (-:
+[DEBUG  ] 
+[DEBUG  ] Executable:   /data/basharat/khan/simulations/peptide_MD/complex_2/software/environments/mmpbsa-env/bin.AVX2_256/gmx
+[DEBUG  ] Data prefix:  /data/basharat/khan/simulations/peptide_MD/complex_2/software/environments/mmpbsa-env
+[DEBUG  ] Working dir:  /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/MMPBSA/Full_Run_20261129_174241/Complex2
+[DEBUG  ] Command line:
+[DEBUG  ]   gmx trjconv -f production_100ps.xtc -s /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr -o _GMXMMPBSA_REC.pdb -n _GMXMMPBSA_COM_index.ndx -dump 0
+[DEBUG  ] 
+[DEBUG  ] Will write pdb: Protein data bank file
+[DEBUG  ] Reading file /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr, VERSION 2026.4 (single precision)
+[DEBUG  ] Reading file /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr, VERSION 2026.4 (single precision)
+[DEBUG  ] Group     0 (        Protein) has  9169 elements
+[DEBUG  ] Group     1 (  GMXMMPBSA_REC) has  8938 elements
+[DEBUG  ] Group     2 (  GMXMMPBSA_LIG) has   231 elements
+[DEBUG  ] Group     3 (    Receptor_CA) has   601 elements
+[DEBUG  ] Group     4 (     Peptide_CA) has    11 elements
+[DEBUG  ] Group     5 (Receptor_Backbone) has  1803 elements
+[DEBUG  ] Group     6 (Peptide_Backbone) has    33 elements
+[DEBUG  ] Group     7 (Complex_Backbone) has  1836 elements
+[DEBUG  ] Group     8 ( Receptor_Heavy) has  4568 elements
+[DEBUG  ] Group     9 (  Peptide_Heavy) has   118 elements
+[DEBUG  ] Group    10 (GMXMMPBSA_REC_GMXMMPBSA_LIG) has  9169 elements
+[DEBUG  ] Select a group: Reading frame       0 time    0.000   
+[DEBUG  ] Precision of production_100ps.xtc is 0.001 (nm)
+[DEBUG  ] Reading frame       1 time  100.000   
+[DEBUG  ] Dumping frame at t= 0 ps
+[DEBUG  ] Last written: frame      0 time    0.000
+[DEBUG  ] 
+[DEBUG  ] 
+[DEBUG  ] GROMACS reminds you: "I believe in miracles cause I'm one" (The Ramones)
+[DEBUG  ] 
+[DEBUG  ] Note that major changes are planned in future for trjconv, to improve usability and utility.
+[DEBUG  ] Select group for output
+[DEBUG  ] Selected 1: 'GMXMMPBSA_REC'
+[INFO   ] No ligand structure file was defined. Using ST approach...
+[INFO   ] Using ligand structure from complex to generate AMBER topology
+[INFO   ] Normal Ligand: Saving group Peptide (2) in _GMXMMPBSA_COM_index.ndx file as _GMXMMPBSA_LIG.pdb
+[DEBUG  ] Running command: echo -e "2"| /data/basharat/khan/simulations/peptide_MD/complex_2/software/environments/mmpbsa-env/bin.AVX2_256/gmx trjconv -f production_100ps.xtc -s /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr -o _GMXMMPBSA_LIG.pdb -n _GMXMMPBSA_COM_index.ndx -dump 0
+[DEBUG  ]                :-) GROMACS - gmx trjconv, 2026.3-conda_forge (-:
+[DEBUG  ] 
+[DEBUG  ] Executable:   /data/basharat/khan/simulations/peptide_MD/complex_2/software/environments/mmpbsa-env/bin.AVX2_256/gmx
+[DEBUG  ] Data prefix:  /data/basharat/khan/simulations/peptide_MD/complex_2/software/environments/mmpbsa-env
+[DEBUG  ] Working dir:  /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/MMPBSA/Full_Run_20261129_174241/Complex2
+[DEBUG  ] Command line:
+[DEBUG  ]   gmx trjconv -f production_100ps.xtc -s /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr -o _GMXMMPBSA_LIG.pdb -n _GMXMMPBSA_COM_index.ndx -dump 0
+[DEBUG  ] 
+[DEBUG  ] Will write pdb: Protein data bank file
+[DEBUG  ] Reading file /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr, VERSION 2026.4 (single precision)
+[DEBUG  ] Reading file /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr, VERSION 2026.4 (single precision)
+[DEBUG  ] Group     0 (        Protein) has  9169 elements
+[DEBUG  ] Group     1 (  GMXMMPBSA_REC) has  8938 elements
+[DEBUG  ] Group     2 (  GMXMMPBSA_LIG) has   231 elements
+[DEBUG  ] Group     3 (    Receptor_CA) has   601 elements
+[DEBUG  ] Group     4 (     Peptide_CA) has    11 elements
+[DEBUG  ] Group     5 (Receptor_Backbone) has  1803 elements
+[DEBUG  ] Group     6 (Peptide_Backbone) has    33 elements
+[DEBUG  ] Group     7 (Complex_Backbone) has  1836 elements
+[DEBUG  ] Group     8 ( Receptor_Heavy) has  4568 elements
+[DEBUG  ] Group     9 (  Peptide_Heavy) has   118 elements
+[DEBUG  ] Group    10 (GMXMMPBSA_REC_GMXMMPBSA_LIG) has  9169 elements
+[DEBUG  ] Select a group: Reading frame       0 time    0.000   
+[DEBUG  ] Precision of production_100ps.xtc is 0.001 (nm)
+[DEBUG  ] Reading frame       1 time  100.000   
+[DEBUG  ] Dumping frame at t= 0 ps
+[DEBUG  ] Last written: frame      0 time    0.000
+[DEBUG  ] 
+[DEBUG  ] 
+[DEBUG  ] GROMACS reminds you: "I believe in miracles cause I'm one" (The Ramones)
+[DEBUG  ] 
+[DEBUG  ] Note that major changes are planned in future for trjconv, to improve usability and utility.
+[DEBUG  ] Select group for output
+[DEBUG  ] Selected 2: 'GMXMMPBSA_LIG'
+[INFO   ] Loading extracted complex, receptor, and ligand PDB files with ParmEd...
+[INFO   ] Loading structures with ParmEd completed in 1.6 seconds.
+[INFO   ] Loaded structures: complex 9169 atoms/612 residues, receptor 8938 atoms/601 residues, ligand 231 atoms/11 residues.
+[INFO   ] Reading receptor/ligand atom indexes and building residue maps...
+[INFO   ] Building receptor/ligand residue maps completed in 0.2 seconds.
+[INFO   ] Residue map built: 601 receptor residues, 11 ligand residues.
+[INFO   ] Checking structural consistency...
+[INFO   ] Validating complex structure...
+[INFO   ] Complex structure validation completed in 0.0 seconds.
+[INFO   ] Validating receptor structure...
+[INFO   ] Receptor structure validation completed in 0.0 seconds.
+[INFO   ] Validating ligand structure...
+[INFO   ] Ligand structure validation completed in 0.0 seconds.
+[INFO   ] No reference structure or chain IDs were provided; assigning chain IDs automatically.
+[INFO   ] Writing fixed complex structure to _GMXMMPBSA_COM_FIXED.pdb...
+[INFO   ] Structure consistency checks complete.
+[INFO   ] Using topology radii for PB (radiopt=0).
+[INFO   ] Building Normal Complex Amber topology...
+[INFO   ] Preparing complex topology from /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/MMPBSA/Complex2/Topology/complex_protein.top using 9169 selected atom indexes...
+[INFO   ] Preprocessing /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/MMPBSA/Complex2/Topology/complex_protein.top include tree for complex topology conversion with solvent/ion removal...
+[INFO   ] Reading preprocessed complex topology with ParmEd...
+[INFO   ] Reading preprocessed complex topology with ParmEd completed in 1.7 seconds.
+[INFO   ] Applying complex index selection to topology (9169 atoms selected)...
+[INFO   ] Applying complex index selection to topology completed in 0.0 seconds.
+[INFO   ] Prepared complex topology selection: 9169 atoms/612 residues retained.
+[INFO   ] Assigning complex coordinates to the selected topology...
+[INFO   ] Writing complex restart coordinates to _GMXMMPBSA_COM.inpcrd...
+[INFO   ] Converting selected complex topology to AMBER AmberParm...
+[INFO   ] Converting selected complex topology to AMBER AmberParm completed in 2.3 seconds.
+[INFO   ] Detected Amber/OPLS force field topology format...
+[INFO   ] Assigning PBRadii mbondi3 to Complex...
+[INFO   ] Writing Normal Complex AMBER topology...
+[INFO   ] No Receptor topology file was defined. Using ST approach...
+[INFO   ] Building AMBER Receptor topology from Complex...
+[INFO   ] Preserving Receptor GB radii inherited from Complex: ArgH and AspGluO modified Bondi2 radii (mbondi3)
+[INFO   ] Writing Normal Receptor AMBER topology...
+[INFO   ] No Ligand topology file was defined. Using ST approach...
+[INFO   ] Building AMBER Ligand topology from Complex...
+[INFO   ] Preserving Ligand GB radii inherited from Complex: ArgH and AspGluO modified Bondi2 radii (mbondi3)
+[INFO   ] Writing Normal Ligand AMBER topology...
+[INFO   ] Selecting all residues for decomposition analysis...
+[INFO   ] Selected 612 residues:
+R::PHE:1    R::ASN:2    R::LEU:3    R::ASP:4    R::ALA:5    R::GLU:6    R::ALA:7    R::PRO:8    R::ALA:9    R::VAL:10
+R::LEU:11   R::SER:12   R::GLY:13   R::PRO:14   R::PRO:15   R::GLY:16   R::SER:17   R::PHE:18   R::PHE:19   R::GLY:20
+R::PHE:21   R::SER:22   R::VAL:23   R::GLU:24   R::PHE:25   R::TYR:26   R::ARG:27   R::PRO:28   R::GLY:29   R::THR:30
+R::ASP:31   R::GLY:32   R::VAL:33   R::SER:34   R::VAL:35   R::LEU:36   R::VAL:37   R::GLY:38   R::ALA:39   R::PRO:40
+R::LYS:41   R::ALA:42   R::ASN:43   R::THR:44   R::SER:45   R::GLN:46   R::PRO:47   R::GLY:48   R::VAL:49   R::LEU:50
+R::GLN:51   R::GLY:52   R::GLY:53   R::ALA:54   R::VAL:55   R::TYR:56   R::LEU:57   R::CYS:58   R::PRO:59   R::TRP:60
+R::GLY:61   R::ALA:62   R::SER:63   R::PRO:64   R::THR:65   R::GLN:66   R::CYS:67   R::THR:68   R::PRO:69   R::ILE:70
+R::GLU:71   R::PHE:72   R::ASP:73   R::SER:74   R::LYS:75   R::GLY:76   R::SER:77   R::ARG:78   R::LEU:79   R::LEU:80
+R::GLU:81   R::SER:82   R::SER:83   R::LEU:84   R::SER:85   R::SER:86   R::SER:87   R::GLU:88   R::GLY:89   R::GLU:90
+R::GLU:91   R::PRO:92   R::VAL:93   R::GLU:94   R::TYR:95   R::LYS:96   R::SER:97   R::LEU:98   R::GLN:99   R::TRP:100
+R::PHE:101  R::GLY:102  R::ALA:103  R::THR:104  R::VAL:105  R::ARG:106  R::ALA:107  R::HIS:108  R::GLY:109  R::SER:110
+R::SER:111  R::ILE:112  R::LEU:113  R::ALA:114  R::CYS:115  R::ALA:116  R::PRO:117  R::LEU:118  R::TYR:119  R::SER:120
+R::TRP:121  R::ARG:122  R::THR:123  R::GLU:124  R::LYS:125  R::GLU:126  R::PRO:127  R::LEU:128  R::SER:129  R::ASP:130
+R::PRO:131  R::VAL:132  R::GLY:133  R::THR:134  R::CYS:135  R::TYR:136  R::LEU:137  R::SER:138  R::THR:139  R::ASP:140
+R::ASN:141  R::PHE:142  R::THR:143  R::ARG:144  R::ILE:145  R::LEU:146  R::GLU:147  R::TYR:148  R::ALA:149  R::PRO:150
+R::CYS:151  R::ARG:152  R::SER:153  R::ASP:154  R::PHE:155  R::SER:156  R::TRP:157  R::ALA:158  R::ALA:159  R::GLY:160
+R::GLN:161  R::GLY:162  R::TYR:163  R::CYS:164  R::GLN:165  R::GLY:166  R::GLY:167  R::PHE:168  R::SER:169  R::ALA:170
+R::GLU:171  R::PHE:172  R::THR:173  R::LYS:174  R::THR:175  R::GLY:176  R::ARG:177  R::VAL:178  R::VAL:179  R::LEU:180
+R::GLY:181  R::GLY:182  R::PRO:183  R::GLY:184  R::SER:185  R::TYR:186  R::PHE:187  R::TRP:188  R::GLN:189  R::GLY:190
+R::GLN:191  R::ILE:192  R::LEU:193  R::SER:194  R::ALA:195  R::THR:196  R::GLN:197  R::GLU:198  R::GLN:199  R::ILE:200
+R::ALA:201  R::GLU:202  R::SER:203  R::TYR:204  R::TYR:205  R::PRO:206  R::GLU:207  R::TYR:208  R::LEU:209  R::ILE:210
+R::ASN:211  R::LEU:212  R::VAL:213  R::GLN:214  R::GLY:215  R::GLN:216  R::LEU:217  R::GLN:218  R::THR:219  R::ARG:220
+R::GLN:221  R::ALA:222  R::SER:223  R::SER:224  R::ILE:225  R::TYR:226  R::ASP:227  R::ASP:228  R::SER:229  R::TYR:230
+R::LEU:231  R::GLY:232  R::TYR:233  R::SER:234  R::VAL:235  R::ALA:236  R::VAL:237  R::GLY:238  R::GLU:239  R::PHE:240
+R::SER:241  R::GLY:242  R::ASP:243  R::ASP:244  R::THR:245  R::GLU:246  R::ASP:247  R::PHE:248  R::VAL:249  R::ALA:250
+R::GLY:251  R::VAL:252  R::PRO:253  R::LYS:254  R::GLY:255  R::ASN:256  R::LEU:257  R::THR:258  R::TYR:259  R::GLY:260
+R::TYR:261  R::VAL:262  R::THR:263  R::ILE:264  R::LEU:265  R::ASN:266  R::GLY:267  R::SER:268  R::ASP:269  R::ILE:270
+R::ARG:271  R::SER:272  R::LEU:273  R::TYR:274  R::ASN:275  R::PHE:276  R::SER:277  R::GLY:278  R::GLU:279  R::GLN:280
+R::MET:281  R::ALA:282  R::SER:283  R::TYR:284  R::PHE:285  R::GLY:286  R::TYR:287  R::ALA:288  R::VAL:289  R::ALA:290
+R::ALA:291  R::THR:292  R::ASP:293  R::VAL:294  R::ASN:295  R::GLY:296  R::ASP:297  R::GLY:298  R::LEU:299  R::ASP:300
+R::ASP:301  R::LEU:302  R::LEU:303  R::VAL:304  R::GLY:305  R::ALA:306  R::PRO:307  R::LEU:308  R::LEU:309  R::MET:310
+R::ASP:311  R::ARG:312  R::THR:313  R::PRO:314  R::ASP:315  R::GLY:316  R::ARG:317  R::PRO:318  R::GLN:319  R::GLU:320
+R::VAL:321  R::GLY:322  R::ARG:323  R::VAL:324  R::TYR:325  R::VAL:326  R::TYR:327  R::LEU:328  R::GLN:329  R::HIS:330
+R::PRO:331  R::ALA:332  R::GLY:333  R::ILE:334  R::GLU:335  R::PRO:336  R::THR:337  R::PRO:338  R::THR:339  R::LEU:340
+R::THR:341  R::LEU:342  R::THR:343  R::GLY:344  R::HIS:345  R::ASP:346  R::GLU:347  R::PHE:348  R::GLY:349  R::ARG:350
+R::PHE:351  R::GLY:352  R::SER:353  R::SER:354  R::LEU:355  R::THR:356  R::PRO:357  R::LEU:358  R::GLY:359  R::ASP:360
+R::LEU:361  R::ASP:362  R::GLN:363  R::ASP:364  R::GLY:365  R::TYR:366  R::ASN:367  R::ASP:368  R::VAL:369  R::ALA:370
+R::ILE:371  R::GLY:372  R::ALA:373  R::PRO:374  R::PHE:375  R::GLY:376  R::GLY:377  R::GLU:378  R::THR:379  R::GLN:380
+R::GLN:381  R::GLY:382  R::VAL:383  R::VAL:384  R::PHE:385  R::VAL:386  R::PHE:387  R::PRO:388  R::GLY:389  R::GLY:390
+R::PRO:391  R::GLY:392  R::GLY:393  R::LEU:394  R::GLY:395  R::SER:396  R::LYS:397  R::PRO:398  R::SER:399  R::GLN:400
+R::VAL:401  R::LEU:402  R::GLN:403  R::PRO:404  R::LEU:405  R::TRP:406  R::ALA:407  R::ALA:408  R::SER:409  R::HIS:410
+R::THR:411  R::PRO:412  R::ASP:413  R::PHE:414  R::PHE:415  R::GLY:416  R::SER:417  R::ALA:418  R::LEU:419  R::ARG:420
+R::GLY:421  R::GLY:422  R::ARG:423  R::ASP:424  R::LEU:425  R::ASP:426  R::GLY:427  R::ASN:428  R::GLY:429  R::TYR:430
+R::PRO:431  R::ASP:432  R::LEU:433  R::ILE:434  R::VAL:435  R::GLY:436  R::SER:437  R::PHE:438  R::GLY:439  R::VAL:440
+R::ASP:441  R::LYS:442  R::ALA:443  R::VAL:444  R::VAL:445  R::TYR:446  R::ARG:447  R::GLY:448  R::ARG:449  R::PRO:450
+R::ILE:451  R::VAL:452  R::SER:453  R::ALA:454  R::SER:455  R::ALA:456  R::SER:457  R::LEU:458  R::THR:459  R::ILE:460
+R::PHE:461  R::PRO:462  R::ALA:463  R::MET:464  R::PHE:465  R::ASN:466  R::PRO:467  R::GLU:468  R::GLU:469  R::ARG:470
+R::SER:471  R::CYS:472  R::SER:473  R::LEU:474  R::GLU:475  R::GLY:476  R::ASN:477  R::PRO:478  R::VAL:479  R::ALA:480
+R::CYS:481  R::ILE:482  R::ASN:483  R::LEU:484  R::SER:485  R::PHE:486  R::CYS:487  R::LEU:488  R::ASN:489  R::ALA:490
+R::SER:491  R::GLY:492  R::LYS:493  R::HIS:494  R::VAL:495  R::ALA:496  R::ASP:497  R::SER:498  R::ILE:499  R::GLY:500
+R::PHE:501  R::THR:502  R::VAL:503  R::GLU:504  R::LEU:505  R::GLN:506  R::LEU:507  R::ASP:508  R::TRP:509  R::GLN:510
+R::LYS:511  R::GLN:512  R::LYS:513  R::GLY:514  R::GLY:515  R::VAL:516  R::ARG:517  R::ARG:518  R::ALA:519  R::LEU:520
+R::PHE:521  R::LEU:522  R::ALA:523  R::SER:524  R::ARG:525  R::GLN:526  R::ALA:527  R::THR:528  R::LEU:529  R::THR:530
+R::GLN:531  R::THR:532  R::LEU:533  R::LEU:534  R::ILE:535  R::GLN:536  R::ASN:537  R::GLY:538  R::ALA:539  R::ARG:540
+R::GLU:541  R::ASP:542  R::CYS:543  R::ARG:544  R::GLU:545  R::MET:546  R::LYS:547  R::ILE:548  R::TYR:549  R::LEU:550
+R::ARG:551  R::ASN:552  R::GLU:553  R::SER:554  R::GLU:555  R::PHE:556  R::ARG:557  R::ASP:558  R::LYS:559  R::LEU:560
+R::SER:561  R::PRO:562  R::ILE:563  R::HIS:564  R::ILE:565  R::ALA:566  R::LEU:567  R::ASN:568  R::PHE:569  R::SER:570
+R::LEU:571  R::ASP:572  R::PRO:573  R::GLN:574  R::ALA:575  R::PRO:576  R::VAL:577  R::ASP:578  R::SER:579  R::HIS:580
+R::GLY:581  R::LEU:582  R::ARG:583  R::PRO:584  R::ALA:585  R::LEU:586  R::HIS:587  R::TYR:588  R::GLN:589  R::SER:590
+R::LYS:591  R::SER:592  R::ARG:593  R::ILE:594  R::GLU:595  R::ASP:596  R::LYS:597  R::ALA:598  R::GLN:599  R::ILE:600
+R::LEU:601  L::PHE:1    L::LEU:2    L::TRP:3    L::TRP:4    L::LEU:5    L::PHE:6    L::LYS:7    L::TRP:8    L::ALA:9
+L::TRP:10   L::LYS:11
+
+[INFO   ] Cleaning normal complex trajectories...
+[DEBUG  ] Running command: echo -e "GMXMMPBSA_REC_GMXMMPBSA_LIG"| /data/basharat/khan/simulations/peptide_MD/complex_2/software/environments/mmpbsa-env/bin.AVX2_256/gmx trjconv -f production_100ps.xtc -s /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr -o COM_traj_0.xtc -n _GMXMMPBSA_COM_index.ndx
+[DEBUG  ]                :-) GROMACS - gmx trjconv, 2026.3-conda_forge (-:
+[DEBUG  ] 
+[DEBUG  ] Executable:   /data/basharat/khan/simulations/peptide_MD/complex_2/software/environments/mmpbsa-env/bin.AVX2_256/gmx
+[DEBUG  ] Data prefix:  /data/basharat/khan/simulations/peptide_MD/complex_2/software/environments/mmpbsa-env
+[DEBUG  ] Working dir:  /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/MMPBSA/Full_Run_20261129_174241/Complex2
+[DEBUG  ] Command line:
+[DEBUG  ]   gmx trjconv -f production_100ps.xtc -s /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr -o COM_traj_0.xtc -n _GMXMMPBSA_COM_index.ndx
+[DEBUG  ] 
+[DEBUG  ] Will write xtc: Compressed trajectory (portable xdr format): xtc
+[DEBUG  ] Reading file /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr, VERSION 2026.4 (single precision)
+[DEBUG  ] Reading file /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr, VERSION 2026.4 (single precision)
+[DEBUG  ] Group     0 (        Protein) has  9169 elements
+[DEBUG  ] Group     1 (  GMXMMPBSA_REC) has  8938 elements
+[DEBUG  ] Group     2 (  GMXMMPBSA_LIG) has   231 elements
+[DEBUG  ] Group     3 (    Receptor_CA) has   601 elements
+[DEBUG  ] Group     4 (     Peptide_CA) has    11 elements
+[DEBUG  ] Group     5 (Receptor_Backbone) has  1803 elements
+[DEBUG  ] Group     6 (Peptide_Backbone) has    33 elements
+[DEBUG  ] Group     7 (Complex_Backbone) has  1836 elements
+[DEBUG  ] Group     8 ( Receptor_Heavy) has  4568 elements
+[DEBUG  ] Group     9 (  Peptide_Heavy) has   118 elements
+[DEBUG  ] Group    10 (GMXMMPBSA_REC_GMXMMPBSA_LIG) has  9169 elements
+[DEBUG  ] Select a group: Reading frame       0 time    0.000   
+[DEBUG  ] Precision of production_100ps.xtc is 0.001 (nm)
+[DEBUG  ] Using output precision of 0.001 (nm)
+[DEBUG  ] Reading frame       1 time  100.000    ->  frame      0 time    0.000      Reading frame       2 time  200.000    ->  frame      1 time  100.000      Reading frame       3 time  300.000    ->  frame      2 time  200.000      Reading frame       4 time  400.000    ->  frame      3 time  300.000      Reading frame       5 time  500.000    ->  frame      4 time  400.000      Reading frame       6 time  600.000    ->  frame      5 time  500.000      Reading frame       7 time  700.000    ->  frame      6 time  600.000      Reading frame       8 time  800.000    ->  frame      7 time  700.000      Reading frame       9 time  900.000    ->  frame      8 time  800.000      Reading frame      10 time 1000.000    ->  frame      9 time  900.000      Reading frame      11 time 1100.000    ->  frame     10 time 1000.000      Reading frame      12 time 1200.000    ->  frame     11 time 1100.000      Reading frame      13 time 1300.000    ->  frame     12 time 1200.000      Reading frame      14 time 1400.000    ->  frame     13 time 1300.000      Reading frame      15 time 1500.000    ->  frame     14 time 1400.000      Reading frame      16 time 1600.000    ->  frame     15 time 1500.000      Reading frame      17 time 1700.000    ->  frame     16 time 1600.000      Reading frame      18 time 1800.000    ->  frame     17 time 1700.000      Reading frame      19 time 1900.000    ->  frame     18 time 1800.000      Reading frame      20 time 2000.000    ->  frame     19 time 1900.000      Reading frame      30 time 3000.000    ->  frame     29 time 2900.000      Reading frame      40 time 4000.000    ->  frame     39 time 3900.000      Reading frame      50 time 5000.000    ->  frame     49 time 4900.000      Reading frame      60 time 6000.000    ->  frame     59 time 5900.000      Reading frame      70 time 7000.000    ->  frame     69 time 6900.000      Reading frame      80 time 8000.000    ->  frame     79 time 7900.000      Reading frame      90 time 9000.000    ->  frame     89 time 8900.000      Reading frame     100 time 10000.000    ->  frame     99 time 9900.000      Reading frame     110 time 11000.000    ->  frame    109 time 10900.000      Reading frame     120 time 12000.000    ->  frame    119 time 11900.000      Reading frame     130 time 13000.000    ->  frame    129 time 12900.000      Reading frame     140 time 14000.000    ->  frame    139 time 13900.000      Reading frame     150 time 15000.000    ->  frame    149 time 14900.000      Reading frame     160 time 16000.000    ->  frame    159 time 15900.000      Reading frame     170 time 17000.000    ->  frame    169 time 16900.000      Reading frame     180 time 18000.000    ->  frame    179 time 17900.000      Reading frame     190 time 19000.000    ->  frame    189 time 18900.000      Reading frame     200 time 20000.000    ->  frame    199 time 19900.000      Reading frame     300 time 30000.000    ->  frame    299 time 29900.000      Reading frame     400 time 40000.000    ->  frame    399 time 39900.000      Reading frame     500 time 50000.000    ->  frame    499 time 49900.000      Reading frame     600 time 60000.000    ->  frame    599 time 59900.000      Reading frame     700 time 70000.000    ->  frame    699 time 69900.000      Reading frame     800 time 80000.000    ->  frame    799 time 79900.000      Reading frame     900 time 90000.000    ->  frame    899 time 89900.000      Reading frame    1000 time 100000.000    ->  frame    999 time 99900.000      Reading frame    1100 time 110000.000    ->  frame   1099 time 109900.000      Reading frame    1200 time 120000.000    ->  frame   1199 time 119900.000      Reading frame    1300 time 130000.000    ->  frame   1299 time 129900.000      Reading frame    1400 time 140000.000    ->  frame   1399 time 139900.000      Reading frame    1500 time 150000.000    ->  frame   1499 time 149900.000      Reading frame    1600 time 160000.000    ->  frame   1599 time 159900.000      Reading frame    1700 time 170000.000    ->  frame   1699 time 169900.000      Reading frame    1800 time 180000.000    ->  frame   1799 time 179900.000      Reading frame    1900 time 190000.000    ->  frame   1899 time 189900.000      Reading frame    2000 time 200000.000    ->  frame   1999 time 199900.000      Reading frame    3000 time 300000.000    ->  frame   2999 time 299900.000      Last frame       3000 time 300000.000   
+[DEBUG  ] Last written: frame   3000 time 300000.000
+[DEBUG  ] 
+[DEBUG  ] 
+[DEBUG  ] GROMACS reminds you: "Between equal rights, force decides." (Karl Marx)
+[DEBUG  ] 
+[DEBUG  ] Note that major changes are planned in future for trjconv, to improve usability and utility.
+[DEBUG  ] Select group for output
+[DEBUG  ] Selected 10: 'GMXMMPBSA_REC_GMXMMPBSA_LIG'
+[INFO   ] Extracting complex trajectory 1/1 completed in 1.8 seconds.
+[INFO   ] Detailed radius provenance saved to GMXMMPBSA_radii.json
+[INFO   ] Radii for complex: mbondi3
+[INFO   ] Radii for receptor: mbondi3
+[INFO   ] Radii for ligand: mbondi3
+[INFO   ] Building AMBER topologies from GROMACS files... Done.
+
+[INFO   ] Loading and checking parameter files for compatibility...
+[INFO   ] Preparing trajectories for simulation...
+
+[INFO   ] 3001 frames were prepared by cpptraj for the calculations.
+[INFO   ] Starting calculations across 16 MPI ranks...
+
+[WARNING] PB/RISM/NMODE will run across 16 MPI ranks; ensure the system has enough RAM.
+
+[INFO   ] Running calculations on normal system...
+[INFO   ] Beginning PB calculations with /data/basharat/khan/simulations/peptide_MD/complex_2/software/environments/mmpbsa-env/bin/sander
+[INFO   ]   calculating complex contribution...
+[DEBUG  ]   Complex progress: 302/3001 frames (10%), 0.27 frame/s, elapsed 18:50, ETA 2:48:19 [16 MPI ranks]
+[DEBUG  ]   Complex progress: 601/3001 frames (20%), 0.27 frame/s, elapsed 37:08, ETA 2:28:17 [16 MPI ranks]
+[DEBUG  ]   Complex progress: 901/3001 frames (30%), 0.27 frame/s, elapsed 55:32, ETA 2:09:26 [16 MPI ranks]
+[DEBUG  ]   Complex progress: 1201/3001 frames (40%), 0.27 frame/s, elapsed 1:13:47, ETA 1:50:35 [16 MPI ranks]
+[DEBUG  ]   Complex progress: 1502/3001 frames (50%), 0.27 frame/s, elapsed 1:32:12, ETA 1:32:01 [16 MPI ranks]
+[DEBUG  ]   Complex progress: 1803/3001 frames (60%), 0.27 frame/s, elapsed 1:50:36, ETA 1:13:29 [16 MPI ranks]
+[DEBUG  ]   Complex progress: 2101/3001 frames (70%), 0.27 frame/s, elapsed 2:08:53, ETA 55:12 [16 MPI ranks]
+[DEBUG  ]   Complex progress: 2401/3001 frames (80%), 0.27 frame/s, elapsed 2:27:07, ETA 36:45 [16 MPI ranks]
+[DEBUG  ]   Complex progress: 2701/3001 frames (90%), 0.27 frame/s, elapsed 2:45:28, ETA 18:22 [16 MPI ranks]
+[INFO   ]   Complex completed: 3001 frames in 3:10:31 (0.26 frame/s)
+[INFO   ]   calculating receptor contribution...
+[DEBUG  ]   Receptor progress: 301/3001 frames (10%), 0.44 frame/s, elapsed 11:16, ETA 1:41:08 [16 MPI ranks]
+[DEBUG  ]   Receptor progress: 602/3001 frames (20%), 0.35 frame/s, elapsed 28:52, ETA 1:55:03 [16 MPI ranks]
+[DEBUG  ]   Receptor progress: 901/3001 frames (30%), 0.32 frame/s, elapsed 46:28, ETA 1:48:18 [16 MPI ranks]
+[DEBUG  ]   Receptor progress: 1201/3001 frames (40%), 0.31 frame/s, elapsed 1:04:04, ETA 1:36:01 [16 MPI ranks]
+[DEBUG  ]   Receptor progress: 1501/3001 frames (50%), 0.31 frame/s, elapsed 1:21:38, ETA 1:21:35 [16 MPI ranks]
+[DEBUG  ]   Receptor progress: 1801/3001 frames (60%), 0.30 frame/s, elapsed 1:39:18, ETA 1:06:10 [16 MPI ranks]
+[DEBUG  ]   Receptor progress: 2101/3001 frames (70%), 0.30 frame/s, elapsed 1:57:03, ETA 50:08 [16 MPI ranks]
+[DEBUG  ]   Receptor progress: 2401/3001 frames (80%), 0.30 frame/s, elapsed 2:14:40, ETA 33:39 [16 MPI ranks]
+[DEBUG  ]   Receptor progress: 2702/3001 frames (90%), 0.30 frame/s, elapsed 2:32:18, ETA 16:51 [16 MPI ranks]
+[INFO   ]   Receptor completed: 3001 frames in 2:57:46 (0.28 frame/s)
+[INFO   ]   calculating ligand contribution...
+[DEBUG  ]   Ligand progress: 2813/3001 frames (93%), 1725.66 frame/s, elapsed 00:01, ETA 00:00 [16 MPI ranks]
+[INFO   ]   Ligand completed: 3001 frames in 01:03 (46.97 frame/s)
+[INFO   ] Parsing results to output files...
+
+[INFO   ] Timing:
+[INFO   ] Total GROMACS setup time:                   0.003 hr.
+[INFO   ] Total AMBER setup time:                     0.000 hr.
+[INFO   ] Creating trajectories with cpptraj:         0.011 hr.
+[INFO   ] Total calculation time:                     6.156 hr.
+[INFO   ] Total PB calculation time:                  6.086 hr.
+[INFO   ] Statistics calculation & output writing:    0.089 hr.
+[INFO   ] Total time taken:                           6.271 hr.
+
+[INFO   ] Run completed with 0 errors and 1 warnings. See gmx_MMPBSA.log for details.
+[INFO   ] 
+Thank you for using gmx_MMPBSA. Please consider supporting gmx_MMPBSA by citing our publication:
+    Valdés-Tresanco, M.S., Valdés-Tresanco, M.E., Valiente, P.A. and Moreno E. 
+    gmx_MMPBSA: A New Tool to Perform End-State Free Energy Calculations with GROMACS. 
+    J Chem Theory Comput., 2021, 17 (10):6281-6291. Epub 2021 Sep 29. PMID: 34586825.
+    https://pubs.acs.org/doi/10.1021/acs.jctc.1c00645
+
+Also consider citing MMPBSA.py:
+    Miller III, B. R., McGee Jr., T. D., Swails, J. M. Homeyer, N. Gohlke, H. and Roitberg, A. E.
+    MMPBSA.py: An Efficient Program for End-State Free Energy Calculations.
+    J. Chem. Theory Comput., 2012, 8 (9) pp 3314-3321
+
+[INFO   ] Finalized...

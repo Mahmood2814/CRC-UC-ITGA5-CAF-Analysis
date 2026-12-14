@@ -1,0 +1,34 @@
+                     :-) GROMACS - gmx trjconv, 2026.4 (-:
+
+Executable:   /data/basharat/khan/software/gromacs-2026.4/bin/gmx
+Data prefix:  /data/basharat/khan/software/gromacs-2026.4
+Working dir:  /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/MMPBSA/Complex2/Benchmark_16MPI
+Command line:
+  gmx trjconv -s /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr -f /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/Complex2/complex2_corrected_300ns.xtc -n /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/index_protein.ndx -o benchmark.xtc -b 200000 -e 295000 -dt 5000 -pbc none
+
+Will write xtc: Compressed trajectory (portable xdr format): xtc
+Reading file /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr, VERSION 2026.4 (single precision)
+Reading file /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr, VERSION 2026.4 (single precision)
+Group     0 (        Protein) has  9169 elements
+Group     1 (       Receptor) has  8938 elements
+Group     2 (        Peptide) has   231 elements
+Group     3 (    Receptor_CA) has   601 elements
+Group     4 (     Peptide_CA) has    11 elements
+Group     5 (Receptor_Backbone) has  1803 elements
+Group     6 (Peptide_Backbone) has    33 elements
+Group     7 (Complex_Backbone) has  1836 elements
+Group     8 ( Receptor_Heavy) has  4568 elements
+Group     9 (  Peptide_Heavy) has   118 elements
+Select a group: Reading frame       0 time    0.000   Reading frame       0 time 200000.000   
+Precision of /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/Complex2/complex2_corrected_300ns.xtc is 0.001 (nm)
+Using output precision of 0.001 (nm)
+Reading frame       1 time 200010.000    ->  frame      0 time 200000.000      Reading frame       2 time 200020.000   Reading frame       3 time 200030.000   Reading frame       4 time 200040.000   Reading frame       5 time 200050.000   Reading frame       6 time 200060.000   Reading frame       7 time 200070.000   Reading frame       8 time 200080.000   Reading frame       9 time 200090.000   Reading frame      10 time 200100.000   Reading frame      11 time 200110.000   Reading frame      12 time 200120.000   Reading frame      13 time 200130.000   Reading frame      14 time 200140.000   Reading frame      15 time 200150.000   Reading frame      16 time 200160.000   Reading frame      17 time 200170.000   Reading frame      18 time 200180.000   Reading frame      19 time 200190.000   Reading frame      20 time 200200.000   Reading frame      30 time 200300.000   Reading frame      40 time 200400.000   Reading frame      50 time 200500.000   Reading frame      60 time 200600.000   Reading frame      70 time 200700.000   Reading frame      80 time 200800.000   Reading frame      90 time 200900.000   Reading frame     100 time 201000.000   Reading frame     110 time 201100.000   Reading frame     120 time 201200.000   Reading frame     130 time 201300.000   Reading frame     140 time 201400.000   Reading frame     150 time 201500.000   Reading frame     160 time 201600.000   Reading frame     170 time 201700.000   Reading frame     180 time 201800.000   Reading frame     190 time 201900.000   Reading frame     200 time 202000.000   Reading frame     300 time 203000.000   Reading frame     400 time 204000.000   Reading frame     500 time 205000.000    ->  frame      1 time 205000.000      Reading frame     600 time 206000.000   Reading frame     700 time 207000.000   Reading frame     800 time 208000.000   Reading frame     900 time 209000.000   Reading frame    1000 time 210000.000    ->  frame      2 time 210000.000      Reading frame    1100 time 211000.000   Reading frame    1200 time 212000.000   Reading frame    1300 time 213000.000   Reading frame    1400 time 214000.000   Reading frame    1500 time 215000.000    ->  frame      3 time 215000.000      Reading frame    1600 time 216000.000   Reading frame    1700 time 217000.000   Reading frame    1800 time 218000.000   Reading frame    1900 time 219000.000   Reading frame    2000 time 220000.000    ->  frame      4 time 220000.000      Reading frame    3000 time 230000.000    ->  frame      6 time 230000.000      Reading frame    4000 time 240000.000    ->  frame      8 time 240000.000      Reading frame    5000 time 250000.000    ->  frame     10 time 250000.000      Reading frame    6000 time 260000.000    ->  frame     12 time 260000.000      Reading frame    7000 time 270000.000    ->  frame     14 time 270000.000      Reading frame    8000 time 280000.000    ->  frame     16 time 280000.000      Reading frame    9000 time 290000.000    ->  frame     18 time 290000.000      
+
+Last written: frame     19 time 295000.000
+
+
+GROMACS reminds you: "Perl: The only language that looks the same before and after RSA encryption." (Keith Bostic)
+
+Note that major changes are planned in future for trjconv, to improve usability and utility.
+Select group for output
+Selected 0: 'Protein'
