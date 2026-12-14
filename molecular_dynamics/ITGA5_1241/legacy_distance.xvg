@@ -1,0 +1,87 @@
+# This file was created Sun Nov 29 17:15:07 2026
+# Created by:
+#                   :-) GROMACS - gmx hbond-legacy, 2026.4 (-:
+# 
+# Executable:   /data/basharat/khan/software/gromacs-2026.4/bin/gmx
+# Data prefix:  /data/basharat/khan/software/gromacs-2026.4
+# Working dir:  /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns
+# Command line:
+#   gmx hbond-legacy -s /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr -f /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/Complex2/complex2_corrected_300ns.xtc -n /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/index_protein.ndx -num /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/Complex2/HBonds/legacy_HBonds_300ns.xvg -dist /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/Complex2/HBonds/legacy_distance.xvg -ang /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/Complex2/HBonds/legacy_angle.xvg -r 0.35 -a 30 -nomerge -tu ns
+# gmx hbond-legacy is part of G R O M A C S:
+#
+# GROningen MAchine for Chemical Simulation
+#
+@    title "Hydrogen Bond Distribution"
+@    xaxis  label "Donor - Acceptor Distance (nm)"
+@    yaxis  label ""
+@TYPE xy
+    0.0025          0
+    0.0075          0
+    0.0125          0
+    0.0175          0
+    0.0225          0
+    0.0275          0
+    0.0325          0
+    0.0375          0
+    0.0425          0
+    0.0475          0
+    0.0525          0
+    0.0575          0
+    0.0625          0
+    0.0675          0
+    0.0725          0
+    0.0775          0
+    0.0825          0
+    0.0875          0
+    0.0925          0
+    0.0975          0
+    0.1025          0
+    0.1075          0
+    0.1125          0
+    0.1175          0
+    0.1225          0
+    0.1275          0
+    0.1325          0
+    0.1375          0
+    0.1425          0
+    0.1475          0
+    0.1525          0
+    0.1575          0
+    0.1625          0
+    0.1675          0
+    0.1725          0
+    0.1775          0
+    0.1825          0
+    0.1875          0
+    0.1925          0
+    0.1975          0
+    0.2025          0
+    0.2075          0
+    0.2125          0
+    0.2175          0
+    0.2225          0
+    0.2275          0
+    0.2325          0
+    0.2375 0.00332082
+    0.2425   0.102946
+    0.2475   0.687411
+    0.2525    2.70315
+    0.2575    6.91064
+    0.2625    13.3231
+    0.2675    20.7253
+    0.2725    26.8522
+    0.2775    28.3499
+    0.2825    25.2084
+    0.2875    20.3135
+    0.2925    15.1596
+    0.2975    10.7362
+    0.3025    7.61465
+    0.3075    5.44283
+    0.3125    3.93518
+    0.3175    2.80942
+    0.3225    2.21499
+    0.3275    1.80985
+    0.3325    1.49769
+    0.3375    1.32169
+    0.3425    1.18553
+    0.3475    1.09255

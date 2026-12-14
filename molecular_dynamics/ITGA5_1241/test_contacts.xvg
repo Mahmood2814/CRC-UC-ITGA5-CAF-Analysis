@@ -1,0 +1,124 @@
+# This file was created Sun Nov 29 15:50:35 2026
+# Created by:
+#                     :-) GROMACS - gmx mindist, 2026.4 (-:
+# 
+# Executable:   /data/basharat/khan/software/gromacs-2026.4/bin/gmx
+# Data prefix:  /data/basharat/khan/software/gromacs-2026.4
+# Working dir:  /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns
+# Command line:
+#   gmx mindist -s /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr -f /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/Complex2/test_100.xtc -n /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/index_protein.ndx -od /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/Complex2/test_distance.xvg -on /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/Complex2/test_contacts.xvg -d 0.45 -nopbc -tu ns
+# gmx mindist is part of G R O M A C S:
+#
+# GROtesk MACabre and Sinister
+#
+@    title "Number of Contacts < 0.45 nm"
+@    xaxis  label "Time (ns)"
+@    yaxis  label "Number"
+@TYPE xy
+@ view 0.15, 0.15, 0.75, 0.85
+@ legend on
+@ legend box on
+@ legend loctype view
+@ legend 0.78, 0.8
+@ legend length 2
+@ s0 legend "Receptor_Heavy-Peptide_Heavy"
+0.000000e+00       237
+1.000000e-02       192
+2.000000e-02       240
+3.000000e-02       215
+4.000000e-02       183
+5.000000e-02       163
+6.000000e-02       169
+7.000000e-02       127
+8.000001e-02       149
+9.000000e-02       153
+1.000000e-01       150
+1.100000e-01       106
+1.200000e-01       118
+1.300000e-01       119
+1.400000e-01       102
+1.500000e-01       119
+1.600000e-01       125
+1.700000e-01        87
+1.800000e-01       157
+1.900000e-01       108
+2.000000e-01       108
+2.100000e-01       147
+2.200000e-01       113
+2.300000e-01       117
+2.400000e-01       130
+2.500000e-01       142
+2.600000e-01       138
+2.700000e-01       147
+2.800000e-01       133
+2.900000e-01       126
+3.000000e-01       114
+3.100000e-01       161
+3.200000e-01       141
+3.300000e-01       126
+3.400000e-01       150
+3.500000e-01       151
+3.600000e-01       154
+3.700000e-01       148
+3.800000e-01       139
+3.900000e-01       143
+4.000000e-01       131
+4.100000e-01       155
+4.200000e-01       141
+4.300000e-01       137
+4.400000e-01       134
+4.500000e-01       133
+4.600000e-01       138
+4.700000e-01       142
+4.800000e-01       150
+4.900000e-01       137
+5.000000e-01       139
+5.100001e-01       142
+5.200000e-01       132
+5.300000e-01       145
+5.400000e-01       147
+5.500000e-01       132
+5.600000e-01       153
+5.700001e-01       137
+5.800000e-01       151
+5.900000e-01       120
+6.000000e-01       143
+6.100000e-01       145
+6.200000e-01       138
+6.300001e-01       135
+6.400000e-01       128
+6.500000e-01       137
+6.600000e-01       151
+6.700000e-01       148
+6.800000e-01       143
+6.900001e-01       124
+7.000000e-01       142
+7.100000e-01       139
+7.200000e-01       128
+7.300000e-01       127
+7.400000e-01       101
+7.500001e-01       139
+7.600001e-01       141
+7.700000e-01       137
+7.800000e-01       118
+7.900000e-01       111
+8.000000e-01       128
+8.100001e-01       104
+8.200001e-01       128
+8.300000e-01       119
+8.400000e-01       137
+8.500000e-01       109
+8.600000e-01       102
+8.700001e-01       111
+8.800001e-01       136
+8.900000e-01       111
+9.000000e-01       121
+9.100000e-01       139
+9.200000e-01       122
+9.300001e-01       124
+9.400001e-01       118
+9.500000e-01       146
+9.600000e-01       149
+9.700000e-01       141
+9.800000e-01       155
+9.900001e-01       146

@@ -1,0 +1,28 @@
+# This file was created Sun Nov 29 16:02:52 2026
+# Created by:
+#                       :-) GROMACS - gmx rmsf, 2026.4 (-:
+# 
+# Executable:   /data/basharat/khan/software/gromacs-2026.4/bin/gmx
+# Data prefix:  /data/basharat/khan/software/gromacs-2026.4
+# Working dir:  /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns
+# Command line:
+#   gmx rmsf -s /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/Complex2/Reference/reference.gro -f /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/Complex2/receptor_aligned.xtc -n /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/index_protein.ndx -o /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/Complex2/RMSF/peptide_receptor_fitted_RMSF.xvg -res -nofit
+# gmx rmsf is part of G R O M A C S:
+#
+# Grunge ROck MAChoS
+#
+@    title "RMS fluctuation"
+@    xaxis  label "Residue"
+@    yaxis  label "(nm)"
+@TYPE xy
+    1   0.5622
+    2   0.4600
+    3   0.4239
+    4   0.4900
+    5   0.4388
+    6   0.3473
+    7   0.2371
+    8   0.2814
+    9   0.3350
+   10   0.3148
+   11   0.4100

@@ -1,0 +1,28 @@
+# This file was created Sun Nov 29 16:01:56 2026
+# Created by:
+#                       :-) GROMACS - gmx rmsf, 2026.4 (-:
+# 
+# Executable:   /data/basharat/khan/software/gromacs-2026.4/bin/gmx
+# Data prefix:  /data/basharat/khan/software/gromacs-2026.4
+# Working dir:  /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns
+# Command line:
+#   gmx rmsf -s /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/Complex2/Reference/reference.gro -f /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/Complex2/complex2_corrected_300ns.xtc -n /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/index_protein.ndx -o /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/Complex2/RMSF/peptide_CA_RMSF.xvg -res
+# gmx rmsf is part of G R O M A C S:
+#
+# Gyas ROwers Mature At Cryogenic Speed
+#
+@    title "RMS fluctuation"
+@    xaxis  label "Residue"
+@    yaxis  label "(nm)"
+@TYPE xy
+    1   0.1476
+    2   0.1894
+    3   0.1847
+    4   0.2115
+    5   0.1528
+    6   0.0919
+    7   0.0978
+    8   0.0925
+    9   0.1033
+   10   0.1235
+   11   0.1921

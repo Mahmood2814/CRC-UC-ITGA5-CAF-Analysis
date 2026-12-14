@@ -1,0 +1,47 @@
+# This file was created Sun Nov 29 17:15:07 2026
+# Created by:
+#                   :-) GROMACS - gmx hbond-legacy, 2026.4 (-:
+# 
+# Executable:   /data/basharat/khan/software/gromacs-2026.4/bin/gmx
+# Data prefix:  /data/basharat/khan/software/gromacs-2026.4
+# Working dir:  /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns
+# Command line:
+#   gmx hbond-legacy -s /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/protein.tpr -f /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/Complex2/complex2_corrected_300ns.xtc -n /data/basharat/khan/simulations/peptide_MD/complex_2/topology_prep/analysis_300ns/index_protein.ndx -num /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/Complex2/HBonds/legacy_HBonds_300ns.xvg -dist /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/Complex2/HBonds/legacy_distance.xvg -ang /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/Complex2/HBonds/legacy_angle.xvg -r 0.35 -a 30 -nomerge -tu ns
+# gmx hbond-legacy is part of G R O M A C S:
+#
+# GROningen MAchine for Chemical Simulation
+#
+@    title "Hydrogen Bond Distribution"
+@    xaxis  label "Hydrogen - Donor - Acceptor Angle (\SO\N)"
+@    yaxis  label ""
+@TYPE xy
+       0.5 0.00454953
+       1.5  0.0136652
+       2.5  0.0215854
+       3.5  0.0300535
+       4.5  0.0346528
+       5.5  0.0417594
+       6.5   0.043619
+       7.5  0.0482184
+       8.5   0.050626
+       9.5  0.0491316
+      10.5  0.0495965
+      11.5  0.0496629
+      12.5  0.0464749
+      13.5  0.0447315
+      14.5  0.0439179
+      15.5  0.0408461
+      16.5  0.0401322
+      17.5  0.0381065
+      18.5  0.0346528
+      19.5  0.0328097
+      20.5  0.0308173
+      21.5  0.0293229
+      22.5  0.0265666
+      23.5   0.025753
+      24.5  0.0246405
+      25.5  0.0228307
+      26.5  0.0208548
+      27.5  0.0213861
+      28.5  0.0202404
+      29.5  0.0187959
