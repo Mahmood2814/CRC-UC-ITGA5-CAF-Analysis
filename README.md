@@ -1,56 +1,55 @@
-## Research Workflow
+## Where to Find the Data
 
-```mermaid
-flowchart TD
+The transcriptomic datasets and molecular structures used in this study are available from the following public repositories.
 
-    A["GSE39582<br/>CRC cohort (n=584)"]
-    B["WGCNA + CAF scoring"]
-    C["Top 100 CAF genes"]
-    D["CAF subtype analysis<br/>CMS, MMR, TNM"]
-    E["TCGA-COAD validation"]
+### Transcriptomic Datasets
 
-    F["GSE206285<br/>UC upregulated genes"]
-    G["DiSignAtlas<br/>CRC upregulated genes"]
-    H["Cross-disease overlap"]
-    I["11 shared genes"]
+| Dataset | Description | Data source |
+|---|---|---|
+| GSE39582 | Colorectal cancer discovery cohort | [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE39582) |
+| TCGA-COAD | Colon adenocarcinoma transcriptomic and clinical data | [GDC](https://portal.gdc.cancer.gov/projects/TCGA-COAD) |
+| GSE206285 | Ulcerative colitis differential gene expression data | [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE206285) |
+| GSE132465 | Colorectal cancer single-cell transcriptomic data | [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132465) |
+| E-MTAB-8107 | Single-cell characterization of ITGA5 expression | [ArrayExpress](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-8107) |
+| DiSignAtlas | Colorectal cancer-associated gene signatures | [DiSignAtlas](https://www.inbirg.com/disignatlas/home) |
 
-    J["Single-cell analysis"]
-    K["Cell-type characterization"]
-    L["ITGA5 prioritization"]
+### Molecular Modeling Data
 
-    M["STRING network"]
-    N["HDOCK docking"]
-    O["ITGA5-1241<br/>Shiva-1"]
-    P["ITGA5-3736<br/>GA-W4"]
+The crystal structure of integrin alpha-5 was obtained from the Protein Data Bank (PDB ID: 3VI4).
 
-    Q["300 ns molecular dynamics"]
-    R["RMSD, RMSF, Rg, SASA"]
-    S["Contacts, PCA, FEL, DCCM"]
-    T["MM/PBSA"]
+- [RCSB PDB: 3VI4](https://www.rcsb.org/structure/3VI4)
+- CancerPPD entry 1241: Shiva-1 peptide
+- CancerPPD entry 3736: GA-W4 peptide
 
-    U["Computational evaluation<br/>of ITGA5-peptide interactions"]
+Selected processed datasets, numerical results, figures, tables and molecular dynamics analysis outputs are provided in the corresponding repository directories.
 
-    A --> B
-    B --> C
-    B --> D
-    C --> E
-    C --> H
-    F --> H
-    G --> H
-    H --> I
-    J --> K
-    K --> L
-    I --> L
-    L --> M
-    L --> N
-    N --> O
-    N --> P
-    O --> Q
-    P --> Q
-    Q --> R
-    Q --> S
-    Q --> T
-    R --> U
-    S --> U
-    T --> U
-```
+## Software and Analytical Tools
+
+The following software and computational tools were used in this study:
+
+- R and RStudio
+- WGCNA
+- EPIC
+- ESTIMATE
+- GSVA
+- Seurat
+- randomForest
+- caret
+- pROC
+- STRING
+- HDOCK
+- GROMACS
+- ACPYPE
+- gmx_MMPBSA
+- Origin
+- Python
+
+## Data and Code Availability
+
+This repository provides selected processed research data, statistical results, research figures, supplementary tables, molecular docking outputs and molecular dynamics analysis files.
+
+The original computational scripts are not available in full. The repository therefore provides selected research materials rather than a complete executable analysis workflow.
+
+## Citation
+
+The manuscript citation and DOI will be provided upon publication.
