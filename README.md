@@ -1,45 +1,48 @@
-# CRC-UC-ITGA5-CAF-Analysis
-R scripts, processed datasets, statistical analyses and molecular modelling files for the study of cancer-associated fibroblasts and ITGA5 in colorectal cancer and ulcerative colitis.
 ## Research Workflow
 
 ```mermaid
 flowchart TD
 
-    A["GSE39582: CRC Discovery Cohort<br/>584 Expression Profiles"]
-    B["WGCNA and CAF Characterization"]
-    C["Top 100 CAF-Associated Genes"]
-    D["CAF Subtypes: CMS, MMR and TNM"]
-    E["TCGA-COAD Assessment"]
-    F["Cross-Disease Gene Intersection"]
-    G["GSE206285<br/>839 UC-Upregulated Genes"]
-    H["DiSignAtlas<br/>1000 CRC-Upregulated Genes"]
-    I["11 Shared Candidate Genes"]
-    J["ITGA5 Prioritization"]
-    K["Single-Cell Transcriptomics"]
-    L["Cellular Characterization"]
-    M["STRING Protein Association Network"]
-    N["HDOCK Molecular Docking"]
-    O["ITGA5-1241: Shiva-1"]
-    P["ITGA5-3736: GA-W4"]
-    Q["300 ns Molecular Dynamics"]
-    R["RMSD, RMSF, Rg and SASA"]
-    S["Contacts, PCA, FEL and DCCM"]
-    T["MM/PBSA Binding Energetics"]
-    U["Computational Evaluation of ITGA5-Peptide Interactions"]
+    A["GSE39582<br/>CRC cohort (n=584)"]
+    B["WGCNA + CAF scoring"]
+    C["Top 100 CAF genes"]
+    D["CAF subtype analysis<br/>CMS, MMR, TNM"]
+    E["TCGA-COAD validation"]
+
+    F["GSE206285<br/>UC upregulated genes"]
+    G["DiSignAtlas<br/>CRC upregulated genes"]
+    H["Cross-disease overlap"]
+    I["11 shared genes"]
+
+    J["Single-cell analysis"]
+    K["Cell-type characterization"]
+    L["ITGA5 prioritization"]
+
+    M["STRING network"]
+    N["HDOCK docking"]
+    O["ITGA5-1241<br/>Shiva-1"]
+    P["ITGA5-3736<br/>GA-W4"]
+
+    Q["300 ns molecular dynamics"]
+    R["RMSD, RMSF, Rg, SASA"]
+    S["Contacts, PCA, FEL, DCCM"]
+    T["MM/PBSA"]
+
+    U["Computational evaluation<br/>of ITGA5-peptide interactions"]
 
     A --> B
     B --> C
     B --> D
     C --> E
-    C --> F
-    G --> F
-    H --> F
-    F --> I
-    I --> J
+    C --> H
+    F --> H
+    G --> H
+    H --> I
+    J --> K
     K --> L
-    L --> J
-    J --> M
-    J --> N
+    I --> L
+    L --> M
+    L --> N
     N --> O
     N --> P
     O --> Q
@@ -50,16 +53,4 @@ flowchart TD
     R --> U
     S --> U
     T --> U
-
-    classDef dataset fill:#DCEBFA,stroke:#3973AC,color:#123456
-    classDef analysis fill:#D5F0EA,stroke:#348C80,color:#164E43
-    classDef target fill:#FCE5CD,stroke:#C47B26,color:#663C12
-    classDef simulation fill:#E8DDF5,stroke:#8055B0,color:#452568
-    classDef result fill:#DDEED8,stroke:#508B42,color:#234C1D
-
-    class A,G,H,K dataset
-    class B,C,D,E,F,L analysis
-    class I,J,M target
-    class N,O,P,Q simulation
-    class R,S,T,U result
 ```
