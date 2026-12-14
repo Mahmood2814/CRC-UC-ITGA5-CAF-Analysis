@@ -1,0 +1,10 @@
+
+===== ITGA5-1241 =====
+Traceback (most recent call last):
+  File "/data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/MMPBSA/Full_Run_20261129_174241/Validated_Results_20261130_102746/extract_mmpbsa.py", line 194, in <module>
+    rows = extract_decomp(
+           ^^^^^^^^^^^^^^^
+  File "/data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/MMPBSA/Full_Run_20261129_174241/Validated_Results_20261130_102746/extract_mmpbsa.py", line 67, in extract_decomp
+    if not fields[0].startswith(("R:", "L:")):
+           ~~~~~~^^^
+IndexError: list index out of range

@@ -1,0 +1,11 @@
+&general
+ startframe=1, endframe=5, interval=1,
+ temperature=300.0, PBRadii=4,
+ interaction_entropy=0, c2_entropy=0,
+/
+&pb
+ istrng=0.150, indi=1.0, exdi=80.0, ipb=2,
+/
+&decomp
+ idecomp=2, dec_verbose=1, print_res="within 6",
+/

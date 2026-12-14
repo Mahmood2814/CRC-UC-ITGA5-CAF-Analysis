@@ -1,0 +1,165 @@
+nohup: 忽略输入
+========================================
+ FULL MM/PBSA PRODUCTION ANALYSIS
+ Started: 2026年 11月 29日 星期日 17:42:41 CST
+ Output: /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/MMPBSA/Full_Run_20261129_174241
+========================================
+文件系统                     容量  已用  可用 已用% 挂载点
+/dev/mapper/work_vg-work_lv   29T   27T  583G   98% /data
+              总计         已用        空闲      共享    缓冲/缓存    可用
+内存：       994Gi        39Gi       344Gi       173Mi       610Gi       947Gi
+交换：       7.5Gi       591Mi       7.0Gi
+
+========================================
+ ITGA5-1241
+ Started: 2026年 11月 29日 星期日 17:42:41 CST
+========================================
+STEP 1: Extracting 3001 frames
+STEP 2: Validating trajectory
+                      :-) GROMACS - gmx check, 2026.4 (-:
+
+Executable:   /data/basharat/khan/software/gromacs-2026.4/bin/gmx
+Data prefix:  /data/basharat/khan/software/gromacs-2026.4
+Working dir:  /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/MMPBSA/Full_Run_20261129_174241/Complex1
+Command line:
+  gmx check -f production_100ps.xtc
+
+Reading frame       0 time    0.000   
+# Atoms  9566
+Precision 0.001 (nm)
+Reading frame       1 time  100.000   Reading frame       2 time  200.000   Reading frame       3 time  300.000   Reading frame       4 time  400.000   Reading frame       5 time  500.000   Reading frame       6 time  600.000   Reading frame       7 time  700.000   Reading frame       8 time  800.000   Reading frame       9 time  900.000   Reading frame      10 time 1000.000   Reading frame      11 time 1100.000   Reading frame      12 time 1200.000   Reading frame      13 time 1300.000   Reading frame      14 time 1400.000   Reading frame      15 time 1500.000   Reading frame      16 time 1600.000   Reading frame      17 time 1700.000   Reading frame      18 time 1800.000   Reading frame      19 time 1900.000   Reading frame      20 time 2000.000   Reading frame      30 time 3000.000   Reading frame      40 time 4000.000   Reading frame      50 time 5000.000   Reading frame      60 time 6000.000   Reading frame      70 time 7000.000   Reading frame      80 time 8000.000   Reading frame      90 time 9000.000   Reading frame     100 time 10000.000   Reading frame     110 time 11000.000   Reading frame     120 time 12000.000   Reading frame     130 time 13000.000   Reading frame     140 time 14000.000   Reading frame     150 time 15000.000   Reading frame     160 time 16000.000   Reading frame     170 time 17000.000   Reading frame     180 time 18000.000   Reading frame     190 time 19000.000   Reading frame     200 time 20000.000   Reading frame     300 time 30000.000   Reading frame     400 time 40000.000   Reading frame     500 time 50000.000   Reading frame     600 time 60000.000   Reading frame     700 time 70000.000   Reading frame     800 time 80000.000   Reading frame     900 time 90000.000   Reading frame    1000 time 100000.000   Reading frame    1100 time 110000.000   Reading frame    1200 time 120000.000   Reading frame    1300 time 130000.000   Reading frame    1400 time 140000.000   Reading frame    1500 time 150000.000   Reading frame    1600 time 160000.000   Reading frame    1700 time 170000.000   Reading frame    1800 time 180000.000   Reading frame    1900 time 190000.000   Reading frame    2000 time 200000.000   Reading frame    3000 time 300000.000   Last frame       3000 time 300000.000   
+
+
+Item        #frames Timestep (ps)
+Step          3001    100
+Time          3001    100
+Lambda           0
+Coords        3001    100
+Velocities       0
+Forces           0
+Box           3001    100
+
+GROMACS reminds you: "If your experiment needs a statistician, you need a better experiment." (Ernest Rutherford)
+
+Checking file production_100ps.xtc
+Trajectory validation PASSED
+STEP 3: Running MM/PBSA
+MPI ranks: 16
+Start time: 2026年 11月 29日 星期日 17:42:52 CST
+
+real	399m23.168s
+user	6150m33.598s
+sys	149m44.081s
+STEP 4: Validating results
+[INFO   ] 3001 frames were prepared by cpptraj for the calculations.
+[WARNING] PB/RISM/NMODE will run across 16 MPI ranks; ensure the system has enough RAM.
+[INFO   ] Total time taken:                           6.655 hr.
+[INFO   ] Run completed with 0 errors and 1 warnings. See gmx_MMPBSA.log for details.
+
+-----------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------
+Delta (Complex - Receptor - Ligand):
+Energy Component       Average     SD(Prop.)         SD   SEM(Prop.)        SEM   Block SD  Block SEM
+-----------------------------------------------------------------------------------------------------
+ΔBOND                    -0.00          8.35       0.00         0.15       0.00       0.00       0.00
+ΔANGLE                    0.00         12.21       0.00         0.22       0.00       0.00       0.00
+ΔDIHED                   -0.00          7.59       0.00         0.14       0.00       0.00       0.00
+ΔVDWAALS               -109.27          6.01      14.94         0.11       0.27      12.52       4.43
+ΔEEL                  -1719.23         28.21      57.15         0.51       1.04      36.42      12.88
+Δ1-4 VDW                  0.00          4.36       0.00         0.08       0.00       0.00       0.00
+Δ1-4 EEL                  0.00         14.38       0.00         0.26       0.00       0.00       0.00
+ΔEPB                   1767.21         15.25      56.28         0.28       1.03      34.52      12.21
+ΔENPOLAR                -12.14          0.40       1.24         0.01       0.02       0.99       0.35
+ΔEDISPER                  0.00          0.00       0.00         0.00       0.00       0.00       0.00
+
+ΔGGAS                 -1828.50         28.84      58.79         0.53       1.07      34.51      12.20
+ΔGSOLV                 1755.07         15.25      55.95         0.28       1.02      34.50      12.20
+
+ΔTOTAL                  -73.43         32.63       9.93         0.60       0.18       2.60       0.92
+-----------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------
+-rw-rw-r-- 1 khan khan 798M 11月 30 00:22 FINAL_DECOMP_MMPBSA.csv
+-rw-rw-r-- 1 khan khan 1.3M 11月 30 00:16 FINAL_DECOMP_MMPBSA.dat
+-rw-rw-r-- 1 khan khan 1.2M 11月 30 00:16 FINAL_RESULTS_MMPBSA.csv
+-rw-rw-r-- 1 khan khan 8.5K 11月 30 00:16 FINAL_RESULTS_MMPBSA.dat
+ITGA5-1241 COMPLETED: 2026年 11月 30日 星期一 00:22:15 CST
+
+========================================
+ ITGA5-3736
+ Started: 2026年 11月 30日 星期一 00:22:15 CST
+========================================
+STEP 1: Extracting 3001 frames
+STEP 2: Validating trajectory
+                      :-) GROMACS - gmx check, 2026.4 (-:
+
+Executable:   /data/basharat/khan/software/gromacs-2026.4/bin/gmx
+Data prefix:  /data/basharat/khan/software/gromacs-2026.4
+Working dir:  /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/MMPBSA/Full_Run_20261129_174241/Complex2
+Command line:
+  gmx check -f production_100ps.xtc
+
+Reading frame       0 time    0.000   
+# Atoms  9169
+Precision 0.001 (nm)
+Reading frame       1 time  100.000   Reading frame       2 time  200.000   Reading frame       3 time  300.000   Reading frame       4 time  400.000   Reading frame       5 time  500.000   Reading frame       6 time  600.000   Reading frame       7 time  700.000   Reading frame       8 time  800.000   Reading frame       9 time  900.000   Reading frame      10 time 1000.000   Reading frame      11 time 1100.000   Reading frame      12 time 1200.000   Reading frame      13 time 1300.000   Reading frame      14 time 1400.000   Reading frame      15 time 1500.000   Reading frame      16 time 1600.000   Reading frame      17 time 1700.000   Reading frame      18 time 1800.000   Reading frame      19 time 1900.000   Reading frame      20 time 2000.000   Reading frame      30 time 3000.000   Reading frame      40 time 4000.000   Reading frame      50 time 5000.000   Reading frame      60 time 6000.000   Reading frame      70 time 7000.000   Reading frame      80 time 8000.000   Reading frame      90 time 9000.000   Reading frame     100 time 10000.000   Reading frame     110 time 11000.000   Reading frame     120 time 12000.000   Reading frame     130 time 13000.000   Reading frame     140 time 14000.000   Reading frame     150 time 15000.000   Reading frame     160 time 16000.000   Reading frame     170 time 17000.000   Reading frame     180 time 18000.000   Reading frame     190 time 19000.000   Reading frame     200 time 20000.000   Reading frame     300 time 30000.000   Reading frame     400 time 40000.000   Reading frame     500 time 50000.000   Reading frame     600 time 60000.000   Reading frame     700 time 70000.000   Reading frame     800 time 80000.000   Reading frame     900 time 90000.000   Reading frame    1000 time 100000.000   Reading frame    1100 time 110000.000   Reading frame    1200 time 120000.000   Reading frame    1300 time 130000.000   Reading frame    1400 time 140000.000   Reading frame    1500 time 150000.000   Reading frame    1600 time 160000.000   Reading frame    1700 time 170000.000   Reading frame    1800 time 180000.000   Reading frame    1900 time 190000.000   Reading frame    2000 time 200000.000   Reading frame    3000 time 300000.000   Last frame       3000 time 300000.000   
+
+
+Item        #frames Timestep (ps)
+Step          3001    100
+Time          3001    100
+Lambda           0
+Coords        3001    100
+Velocities       0
+Forces           0
+Box           3001    100
+
+GROMACS reminds you: "I Wrapped a Newspaper Round My Head" (F. Zappa)
+
+Checking file production_100ps.xtc
+Trajectory validation PASSED
+STEP 3: Running MM/PBSA
+MPI ranks: 16
+Start time: 2026年 11月 30日 星期一 00:22:25 CST
+
+real	376m18.438s
+user	5788m40.192s
+sys	144m26.902s
+STEP 4: Validating results
+[INFO   ] 3001 frames were prepared by cpptraj for the calculations.
+[WARNING] PB/RISM/NMODE will run across 16 MPI ranks; ensure the system has enough RAM.
+[INFO   ] Total time taken:                           6.271 hr.
+[INFO   ] Run completed with 0 errors and 1 warnings. See gmx_MMPBSA.log for details.
+
+-----------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------
+Delta (Complex - Receptor - Ligand):
+Energy Component       Average     SD(Prop.)         SD   SEM(Prop.)        SEM   Block SD  Block SEM
+-----------------------------------------------------------------------------------------------------
+ΔBOND                    -0.00          4.81       0.00         0.09       0.00       0.00       0.00
+ΔANGLE                   -0.00          6.72       0.00         0.12       0.00       0.00       0.00
+ΔDIHED                   -0.00          5.02       0.00         0.09       0.00       0.00       0.00
+ΔVDWAALS                -55.22          5.39       7.58         0.10       0.14       3.52       1.24
+ΔEEL                   -516.50         19.69      32.62         0.36       0.60      13.00       4.60
+Δ1-4 VDW                 -0.00          2.62       0.00         0.05       0.00       0.00       0.00
+Δ1-4 EEL                 -0.00          8.11       0.00         0.15       0.00       0.00       0.00
+ΔEPB                    539.56         18.16      31.53         0.33       0.58      13.17       4.66
+ΔENPOLAR                 -6.89          0.39       0.62         0.01       0.01       0.26       0.09
+ΔEDISPER                  0.00          0.00       0.00         0.00       0.00       0.00       0.00
+
+ΔGGAS                  -571.72         20.41      32.52         0.37       0.59      13.14       4.65
+ΔGSOLV                  532.67         18.16      31.38         0.33       0.57      13.14       4.64
+
+ΔTOTAL                  -39.05         27.32       6.48         0.50       0.12       2.81       0.99
+-----------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------
+-rw-rw-r-- 1 khan khan 761M 11月 30 06:38 FINAL_DECOMP_MMPBSA.csv
+-rw-rw-r-- 1 khan khan 1.2M 11月 30 06:33 FINAL_DECOMP_MMPBSA.dat
+-rw-rw-r-- 1 khan khan 1.2M 11月 30 06:33 FINAL_RESULTS_MMPBSA.csv
+-rw-rw-r-- 1 khan khan 8.5K 11月 30 06:33 FINAL_RESULTS_MMPBSA.dat
+ITGA5-3736 COMPLETED: 2026年 11月 30日 星期一 06:38:43 CST
+
+========================================
+ BOTH MM/PBSA CALCULATIONS COMPLETED
+ Finished: 2026年 11月 30日 星期一 06:38:43 CST
+ Results: /data/basharat/khan/simulations/peptide_MD/complex_2/PBC_Validated/MMPBSA/Full_Run_20261129_174241
+========================================
