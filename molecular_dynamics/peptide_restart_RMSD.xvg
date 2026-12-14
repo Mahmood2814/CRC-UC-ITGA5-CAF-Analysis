@@ -1,0 +1,49 @@
+# This file was created Thu Nov 26 14:43:49 2026
+# Created by:
+#                       :-) GROMACS - gmx rms, 2026.4 (-:
+# 
+# Executable:   /data/basharat/khan/software/gromacs-2026.4/bin/gmx
+# Data prefix:  /data/basharat/khan/software/gromacs-2026.4
+# Working dir:  /data/basharat/khan/simulations/peptide_MD/complex_1/topology_prep/recovery_300ns
+# Command line:
+#   gmx rms -s analysis_300ns/Quality_Control/reference_39550ps.gro -f analysis_300ns/complex1_300ns_centered.xtc -n analysis_300ns/index_protein.ndx -o analysis_300ns/Quality_Control/peptide_restart_RMSD.xvg -b 39.4 -e 39.7 -tu ns -nomw
+# gmx rms is part of G R O M A C S:
+#
+# GROwing Monsters And Cloning Shrimps
+#
+@    title "RMSD"
+@    xaxis  label "Time (ns)"
+@    yaxis  label "RMSD (nm)"
+@TYPE xy
+@ subtitle "Peptide_Backbone after lsq fit to Receptor_Backbone"
+  39.4000015    0.1147280
+  39.4100037    0.1433050
+  39.4200020    0.1765073
+  39.4300003    0.1454821
+  39.4400024    0.1607157
+  39.4500008    0.1529422
+  39.4600029    0.1523976
+  39.4700012    0.1378206
+  39.4800034    0.0987831
+  39.4900017    0.0833839
+  39.5000000    0.0576074
+  39.5100021    0.0685624
+  39.5200005    0.0923525
+  39.5300026    0.0851496
+  39.5400009    0.1025548
+  39.5500031    0.0000009
+  39.5600014    0.0949610
+  39.5700035    0.1034377
+  39.5800018    0.1086987
+  39.5900002    0.1080542
+  39.6000023    0.1190492
+  39.6100006    0.1090282
+  39.6200027    0.1161738
+  39.6300011    0.0813257
+  39.6400032    0.1025656
+  39.6500015    0.0680171
+  39.6600037    0.1087335
+  39.6700020    0.0930768
+  39.6800003    0.1081929
+  39.6900024    0.1101084
+  39.7000008    0.1050970

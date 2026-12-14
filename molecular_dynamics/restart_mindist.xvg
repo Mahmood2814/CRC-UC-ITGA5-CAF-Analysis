@@ -1,0 +1,55 @@
+# This file was created Thu Nov 26 14:44:33 2026
+# Created by:
+#                     :-) GROMACS - gmx mindist, 2026.4 (-:
+# 
+# Executable:   /data/basharat/khan/software/gromacs-2026.4/bin/gmx
+# Data prefix:  /data/basharat/khan/software/gromacs-2026.4
+# Working dir:  /data/basharat/khan/simulations/peptide_MD/complex_1/topology_prep/recovery_300ns
+# Command line:
+#   gmx mindist -s analysis_300ns/complex1_protein.tpr -f analysis_300ns/complex1_300ns_centered.xtc -n analysis_300ns/index_protein.ndx -od analysis_300ns/Quality_Control/restart_mindist.xvg -on analysis_300ns/Quality_Control/restart_contacts.xvg -d 0.45 -b 39.4 -e 39.7 -tu ns -ng 1
+# gmx mindist is part of G R O M A C S:
+#
+# Gnomes, ROck Monsters And Chili Sauce
+#
+@    title "Minimum Distance"
+@    xaxis  label "Time (ns)"
+@    yaxis  label "Distance (nm)"
+@TYPE xy
+@ view 0.15, 0.15, 0.75, 0.85
+@ legend on
+@ legend box on
+@ legend loctype view
+@ legend 0.78, 0.8
+@ legend length 2
+@ s0 legend "Receptor_Heavy-Peptide_Heavy"
+3.940000e+01  2.791368e-01
+3.941000e+01  2.858395e-01
+3.942000e+01  2.649945e-01
+3.943000e+01  2.843127e-01
+3.944000e+01  2.719794e-01
+3.945000e+01  2.763079e-01
+3.946000e+01  2.843409e-01
+3.947000e+01  2.802039e-01
+3.948000e+01  2.721583e-01
+3.949000e+01  2.715614e-01
+3.950000e+01  2.725407e-01
+3.951000e+01  2.768541e-01
+3.952000e+01  2.696336e-01
+3.953000e+01  2.750908e-01
+3.954000e+01  2.745712e-01
+3.955000e+01  2.818762e-01
+3.956000e+01  2.674525e-01
+3.957000e+01  2.755304e-01
+3.958000e+01  2.776763e-01
+3.959000e+01  2.642567e-01
+3.960000e+01  2.766278e-01
+3.961000e+01  2.710594e-01
+3.962000e+01  2.763132e-01
+3.963000e+01  2.717100e-01
+3.964000e+01  2.701961e-01
+3.965000e+01  2.689909e-01
+3.966000e+01  2.765844e-01
+3.967000e+01  2.756973e-01
+3.968000e+01  2.849036e-01
+3.969000e+01  2.781022e-01
+3.970000e+01  2.793581e-01

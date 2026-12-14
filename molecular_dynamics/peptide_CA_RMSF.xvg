@@ -1,0 +1,55 @@
+# This file was created Thu Nov 26 14:58:31 2026
+# Created by:
+#                       :-) GROMACS - gmx rmsf, 2026.4 (-:
+# 
+# Executable:   /data/basharat/khan/software/gromacs-2026.4/bin/gmx
+# Data prefix:  /data/basharat/khan/software/gromacs-2026.4
+# Working dir:  /data/basharat/khan/simulations/peptide_MD/complex_1/topology_prep/recovery_300ns
+# Command line:
+#   gmx rmsf -s analysis_300ns/complex1_protein.tpr -f analysis_300ns/complex1_300ns_centered.xtc -n analysis_300ns/index_protein.ndx -o analysis_300ns/RMSF/peptide_CA_RMSF.xvg -res
+# gmx rmsf is part of G R O M A C S:
+#
+# GRowing Old MAkes el Chrono Sweat
+#
+@    title "RMS fluctuation"
+@    xaxis  label "Residue"
+@    yaxis  label "(nm)"
+@TYPE xy
+    1   0.4768
+    2   0.3290
+    3   0.2978
+    4   0.2188
+    5   0.1488
+    6   0.1375
+    7   0.1426
+    8   0.1052
+    9   0.1236
+   10   0.1333
+   11   0.1273
+   12   0.1715
+   13   0.2037
+   14   0.1729
+   15   0.2117
+   16   0.1884
+   17   0.2337
+   18   0.2701
+   19   0.2617
+   20   0.2429
+   21   0.2150
+   22   0.2214
+   23   0.2238
+   24   0.2814
+   25   0.3316
+   26   0.5381
+   27   0.6129
+   28   0.8668
+   29   0.6863
+   30   0.4420
+   31   0.3323
+   32   0.2769
+   33   0.3303
+   34   0.3779
+   35   0.5705
+   36   0.4100
+   37   0.2596
+   38   0.2462
